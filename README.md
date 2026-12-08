@@ -202,7 +202,7 @@ build without the host follows `document.visibilityState`.
   when called more than once, since the host ignores repeat calls. Warnings go
   to the browser console (`console.warn`) in HTML5 builds, else to `print`.
 - **`track(type, props)`** records a gameplay event with a type and optional
-  properties; see the SDK's [Event tracking](https://github.com/Minit-Games/minit-sdk#event-tracking) for the size limit.
+  properties; see the SDK's [Event tracking](https://github.com/Minit-Games/minit-sdk#event-tracking) for the size limit and built-in events.
 - **`get_config_value`** returns `default` when the key is absent; the reserved
   key `"userData"` always returns `default` so it never bleeds into config.
   Declare the game's config keys in your build's `meta.json` `config` array —
