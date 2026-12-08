@@ -201,11 +201,8 @@ build without the host follows `document.visibilityState`.
   like a JS string, so an emoji counts 2) — the platform cuts it to 64 — and
   when called more than once, since the host ignores repeat calls. Warnings go
   to the browser console (`console.warn`) in HTML5 builds, else to `print`.
-- **`track(key, props)`** records a gameplay event: `key` is a non-empty string
-  not starting with `minit.`; `props` values must be booleans, finite numbers or
-  strings — any other value drops the whole event. See the
-  [SDK's event tracking rules](https://github.com/Minit-Games/minit-sdk#event-tracking)
-  for the budget. Outside the Minit app it only logs.
+- **`track(type, props)`** records a gameplay event with a type and optional
+  properties; see the SDK's [Event tracking](https://github.com/Minit-Games/minit-sdk#event-tracking) for the size limit.
 - **`get_config_value`** returns `default` when the key is absent; the reserved
   key `"userData"` always returns `default` so it never bleeds into config.
   Declare the game's config keys in your build's `meta.json` `config` array —
